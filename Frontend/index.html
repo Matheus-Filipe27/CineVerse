@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>CineVerse</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+
+  <div class="background-glow"></div>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <div class="logo">
+
+      <h1>CineVerse</h1>
+
+      <p>Filmes • Séries • Animes</p>
+
+    </div>
+
+    <div class="search-box">
+
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Pesquisar filmes, séries ou animes..."
+      />
+
+    </div>
+
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h2>
+        Descubra filmes, séries e animes incríveis
+      </h2>
+
+      <p>
+        Explore um catálogo cinematográfico moderno
+        com avaliações, sinopses, trailers e streamings oficiais.
+      </p>
+
+      <button>
+        Explorar Agora
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- CONTEÚDOS -->
+
+  <section class="movies-section">
+
+    <div class="section-title">
+
+      <h3>Populares no CineVerse</h3>
+
+    </div>
+
+    <div
+      class="movies-container"
+      id="moviesContainer"
+    ></div>
+
+  </section>
+
+  <!-- MODAL -->
+
+  <div class="modal" id="movieModal">
+
+    <div class="modal-content">
+
+      <span
+        class="close-modal"
+        id="closeModal"
+      >
+        ✕
+      </span>
+
+      <img
+        id="modalImage"
+        src=""
+        alt=""
+      />
+
+      <div class="modal-info">
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalDescription"></p>
+
+        <div class="modal-extra">
+
+          <span id="modalRating"></span>
+
+          <span id="modalDate"></span>
+
+        </div>
+
+        <!-- O JS insere aqui o trailer e os streamings -->
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
